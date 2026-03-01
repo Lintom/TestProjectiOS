@@ -1,6 +1,6 @@
 //
-//  AppTestProjectApp.swift
-//  AppTestProject
+//  TestProjectiOSApp.swift
+//  TestProjectiOS
 //
 //  Created by Konstantin Kroshkin on 01.03.2026.
 //  Copyright © 2026 ___ORGANIZATIONNAME___. All rights reserved.
@@ -10,7 +10,7 @@
 import SwiftUI
 
 @main
-struct AppTestProjectApp: App {
+struct TestProjectiOSApp: App {
     
     init() {
 #if DEBUG

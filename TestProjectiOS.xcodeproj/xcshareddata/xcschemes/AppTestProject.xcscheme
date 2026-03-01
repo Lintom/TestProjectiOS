@@ -16,9 +16,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "3EC5D2C02F54650E00E6C950"
-               BuildableName = "AppTestProject.app"
-               BlueprintName = "AppTestProject"
-               ReferencedContainer = "container:AppTestProject.xcodeproj">
+               BuildableName = "TestProjectiOS.app"
+               BlueprintName = "TestProjectiOS"
+               ReferencedContainer = "container:TestProjectiOS.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -36,9 +36,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "3EC5D2CE2F54651000E6C950"
-               BuildableName = "AppTestProjectTests.xctest"
-               BlueprintName = "AppTestProjectTests"
-               ReferencedContainer = "container:AppTestProject.xcodeproj">
+               BuildableName = "TestProjectiOSTests.xctest"
+               BlueprintName = "TestProjectiOSTests"
+               ReferencedContainer = "container:TestProjectiOS.xcodeproj">
             </BuildableReference>
          </TestableReference>
          <TestableReference
@@ -47,9 +47,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "3EC5D2D82F54651000E6C950"
-               BuildableName = "AppTestProjectUITests.xctest"
-               BlueprintName = "AppTestProjectUITests"
-               ReferencedContainer = "container:AppTestProject.xcodeproj">
+               BuildableName = "TestProjectiOSUITests.xctest"
+               BlueprintName = "TestProjectiOSUITests"
+               ReferencedContainer = "container:TestProjectiOS.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -69,9 +69,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "3EC5D2C02F54650E00E6C950"
-            BuildableName = "AppTestProject.app"
-            BlueprintName = "AppTestProject"
-            ReferencedContainer = "container:AppTestProject.xcodeproj">
+            BuildableName = "TestProjectiOS.app"
+            BlueprintName = "TestProjectiOS"
+            ReferencedContainer = "container:TestProjectiOS.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -86,9 +86,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "3EC5D2C02F54650E00E6C950"
-            BuildableName = "AppTestProject.app"
-            BlueprintName = "AppTestProject"
-            ReferencedContainer = "container:AppTestProject.xcodeproj">
+            BuildableName = "TestProjectiOS.app"
+            BlueprintName = "TestProjectiOS"
+            ReferencedContainer = "container:TestProjectiOS.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

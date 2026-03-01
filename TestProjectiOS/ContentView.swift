@@ -1,6 +1,6 @@
 //
 //  ContentView.swift
-//  AppTestProject
+//  TestProjectiOS
 //
 //  Created by Konstantin Kroshkin on 01.03.2026.
 //  Copyright © 2026 ___ORGANIZATIONNAME___. All rights reserved.
