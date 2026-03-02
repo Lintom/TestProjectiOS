@@ -25,18 +25,6 @@ struct ContentView: View {
                 ForEach(Array(viewModel.articles.enumerated()), id: \.element.id) { index, article in
                     HStack {
                         Text("\(index)")
-                        // Загружаем изображение на главном потоке для тестового примера
-                        if (index == 25 || index == 35 || index == 45) {
-                            if let data =  viewModel.getImageData(url: article.urlToImage),
-                               let uiImage = UIImage(data: data) {
-                                Image(uiImage: uiImage)
-                                    .resizable()
-                                    .aspectRatio(contentMode: .fill)
-                                    .frame(width: 60, height: 60)
-                                    .cornerRadius(8)
-                            }
-                        }
-                        else {
                             AsyncImage(url: URL(string: article.urlToImage ?? "")) { image in
                                 image
                                     .resizable()
@@ -47,7 +35,7 @@ struct ContentView: View {
                             }
                             .frame(width: 60, height: 60)
                             .cornerRadius(8)
-                        }
+                    
                         
                         Spacer(minLength: 16)
                         
