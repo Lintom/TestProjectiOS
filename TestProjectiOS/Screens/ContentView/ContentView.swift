@@ -8,7 +8,6 @@
 
 
 import SwiftUI
-import UIKit
 
 
 struct ContentView: View {
@@ -46,7 +45,7 @@ struct ContentView: View {
                 }
             }
             .navigationTitle("News API")
-            .navigationBarTitleDisplayMode(.inline)
+//            .navigationBarTitleDisplayMode(.inline)
         }
     }
 }
