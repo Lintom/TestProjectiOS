@@ -1,6 +1,6 @@
 //
 //  Source.swift
-//  AppTestProject
+//  TestProjectiOS
 //
 //  Created by Konstantin Kroshkin on 01.03.2026.
 //  Copyright © 2026 . All rights reserved.

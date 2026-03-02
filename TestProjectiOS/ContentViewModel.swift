@@ -1,5 +1,5 @@
 //
-//  ContentViewЬщвуд.swift
+//  ContentViewModel.swift
 //  TestProjectiOS
 //
 //  Created by Konstantin Kroshkin on 01.03.2026.
@@ -7,8 +7,6 @@
 //
 
 import Foundation
-import UIKit
-
 
 class ContentViewModel: ObservableObject {
     @Published var articles: [Article] = []
@@ -51,10 +49,6 @@ class ContentViewModel: ObservableObject {
             return try? Data(contentsOf: url)
         }
         return nil
-    }
-    
-    func getUIImage() -> UIImage? {
-        return UIImage(named: "")
     }
     
     func fetchItems() {
