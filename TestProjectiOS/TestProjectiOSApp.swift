@@ -20,7 +20,7 @@ struct TestProjectiOSApp: App {
     
     var body: some Scene {
         WindowGroup {
-            InefficientView()
+            OptimizedView()
         }
     }
 }
