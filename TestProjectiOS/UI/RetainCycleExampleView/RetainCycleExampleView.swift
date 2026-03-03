@@ -21,8 +21,7 @@ struct RetainCycleExampleView: View {
                 }
             }
             .sheet(isPresented: $isDetailPresented) {
-                // Здесь может возникнуть retain cycle
-                DetailView(manager: manager)
+                FixedDetailView(manager: manager)
             }
         }
     }
